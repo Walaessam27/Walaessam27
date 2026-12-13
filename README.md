@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 # Hi, I'm Walaa Issam Ashqar 👋
 ### Computer Engineer | AI Master's Student | Full-Stack & ML Developer
@@ -60,4 +60,37 @@ I am a **Computer Engineering graduate** and **Master's student in Artificial In
 ---
 
 ### 📌 Featured Work
-Check out my pinned repositories below for full-stack applications, AI/ML models, and scalable backend architectures!
+Check out my pinned repositories below for full-stack applications, AI/ML models, and scalable backend architectures! -->
+
+
+
+<div align="center">
+
+# ✨ Hey there, I'm Walaa! ✨
+### Computer Engineer • AI Master's Student • Full-Stack & ML Builder
+
+*Bridging solid software engineering with intelligent AI systems & interactive 3D web experiences.*
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walaessam27)
+[![Gmail](https://img.shields.io/badge/Say_Hello_via_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walaessam12@gmail.com)
+
+</div>
+
+---
+
+### 👩‍💻 Who Am I in a Nutshell?
+
+I love turning complex ideas and algorithms into **clean, scalable, and human-friendly applications**—whether that means training a neural network from scratch, orchestrating a FastAPI backend, or bringing a 3D digital twin to life in the browser.
+
+```python
+class WalaaIssamAshqar:
+    def __init__(self):
+        self.degrees = [
+            "B.Sc. in Computer Engineering 🎓",
+            "M.Sc. in Artificial Intelligence (In Progress) 🧠"
+        ]
+        self.superpowers = ["Full-Stack Engineering", "Machine Learning", "Cloud & AWS"]
+        self.currently_into = "Smart AI + Interactive 3D Web Apps 🌱✨"
+
+    def say_hi(self):
+        return "Always excited to build, learn, and collaborate on impactful tech! ☕"
